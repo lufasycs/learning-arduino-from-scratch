@@ -1,7 +1,7 @@
 21/5
 Difficulty: Easy
 
-#Led blink
+# Led blink
 
 Objective: To understand the basic principles of Arduino programming and electronics by creating a simple LED blinking project.
 
