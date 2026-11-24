@@ -11,11 +11,11 @@ Make basic circuits in the protoboard
 
 ## Components used:
 
-Arduino Uno
-Protoboard
-Red LED
-Resistor 220
-Several jumpers
+* Arduino Uno
+* Protoboard
+* Red LED
+* Resistor 220
+* Several jumpers
 
 ## Operation:
 The Arduino turns ON
@@ -36,5 +36,8 @@ It was my first time programming, so the language seemed strange and confusing t
 ## How I solve them:
 I search the parts of a LED
 I watched detailed and graphic tutorials
+
+<img width="289" height="368" alt="image" src="https://github.com/user-attachments/assets/06392e9b-30e5-46f3-9a71-3dff798f7d3f" />
+
 
 
