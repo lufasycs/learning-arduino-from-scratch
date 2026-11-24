@@ -16,5 +16,5 @@ Hello! This repository serves as my digital lab notebook. Here, I document my pr
 * Breadboard and jumper wires
 * Basic component kit (LEDs, 220Ω and 10kΩ resistors, push buttons, various sensors)
 
-## My next steps
+## My next steps ヾ(≧▽≦*)o
 Once these fundamentals are mastered, I apply what I have learned to formal scientific inquiry projects (such as my latency experiment using the KY-037 sensor).
