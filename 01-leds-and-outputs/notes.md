@@ -6,8 +6,8 @@ Difficulty: Easy
 ## Objective: To understand the basic principles of Arduino programming and electronics by creating a simple LED blinking project.
 
 ## What I want to learn:
-Write a simple code in Arduino
-Make basic circuits in the protoboard
+* Write a simple code in Arduino
+* Make basic circuits in the protoboard
 
 ## Components used:
 
