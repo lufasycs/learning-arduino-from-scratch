@@ -18,10 +18,10 @@ Make basic circuits in the protoboard
 * Several jumpers
 
 ## Operation:
-The Arduino turns ON
-The LED turns ON
-5 second pass
-The LED turns OFF
+* The Arduino turns ON
+* The LED turns ON
+* 5 second pass
+* The LED turns OFF
 
 ## Learnings:
 I understood how void set up() and void loop() works
