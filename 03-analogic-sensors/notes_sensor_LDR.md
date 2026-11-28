@@ -25,6 +25,7 @@ Difficulty: Medium
 * I shine a flashlight at the sensor; it reads a value greater than 100.
 * The LED turns on.
 
+Data:
 * Value when the LDR sensor is completely covered: 10
 * Value under ambient room lighting: 58
 * Value with the flashlight: 300
