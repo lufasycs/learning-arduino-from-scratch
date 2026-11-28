@@ -40,4 +40,5 @@
 * I searched how the connections in the protoboard works.
 * I searched how the new functions works
 
+<img width="855" height="641" alt="image" src="https://github.com/user-attachments/assets/d7f0557f-49ed-4e55-9c7c-d7676c0fb9f9" />
 
