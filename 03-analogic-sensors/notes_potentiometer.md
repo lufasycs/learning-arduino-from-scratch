@@ -11,7 +11,6 @@ Difficulty: Easy
 
 ## Components used:
 
-Components
 * Arduino Uno
 * Breadboard
 * Red LED
