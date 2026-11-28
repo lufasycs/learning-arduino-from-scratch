@@ -6,12 +6,12 @@ Hello! This repository serves as my digital lab notebook. Here, I document my pr
 
 ## My Learning Path \(￣︶￣*\))
 
-| Level | Folder | Component |
+| Level | Folder | Components |
 | :--- | :--- | :--- |
 | **01** | `/01-leds-and-outputs` | LEDs and resistors | 
 | **02** | `/02-buttons-and-inputs` | Push buttons | 
 | **03** | `/03-analog-sensors` | Potentiometers / LDRs | 
-| **04** | `/04-specific-modules` | KY-037 sound sensor |
+| **04** | `/04-specific-modules` | KY-037 sound sensor / Motor / Pasive buzzer / Channel module |
 
 
 ## Hardware I am using
