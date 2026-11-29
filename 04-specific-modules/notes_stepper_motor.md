@@ -39,3 +39,4 @@ Difficulty: Easy
 * I identified the model of my motor and driver
 * I waited for the motor to cool down and then I connected it properly.
 
+<img width="720" height="396" alt="1000099649" src="https://github.com/user-attachments/assets/c24cac4c-e2fb-4edf-b92e-b85d0395693a" />
